@@ -1,0 +1,12 @@
+# Native project files kept in scope:
+# testPilot.cpp
+# testPilot.rc
+# images/testPilot.ico
+# README.md
+
+# Not in scope of this project: generated native build files
+testPilot.exe
+testPilot-res.o
+
+# Not in scope of this project: local editor settings
+.vscode/
